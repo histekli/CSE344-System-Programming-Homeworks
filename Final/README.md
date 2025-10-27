@@ -1,46 +1,50 @@
-# Çok İş Parçacıklı Dağıtık Sohbet ve Dosya Sunucusu
+# Final Project - Multi-threaded Distributed Chat and File Server
 
-Bu proje, POSIX kütüphaneleri kullanılarak geliştirilmiş çok iş parçacıklı bir sohbet ve dosya paylaşım sunucusudur.
+This project is a multi-threaded chat and file sharing server developed using POSIX libraries.
 
-## Özellikler
+## Features
 
-- Çok istemcili eşzamanlı bağlantı desteği
-- Metin tabanlı sohbet özelliği
-- Dosya paylaşım desteği
-- Thread havuzu kullanımı
-- Güvenli kaynak yönetimi
+- Multi-client concurrent connection support
+- Text-based chat functionality
+- File sharing support
+- Thread pool implementation
+- Safe resource management
 
-## Derleme
+## How to Compile
 
-Projeyi derlemek için:
+To compile the project:
 
 ```bash
 make
 ```
 
-## Kullanım
+## How to Run
 
-### Sunucu Başlatma
+### Starting the Server
 
 ```bash
 ./server <port>
 ```
 
-### İstemci Başlatma
+### Starting the Client
 
 ```bash
-./client <sunucu_ip> <port>
+./client <server_ip> <port>
 ```
 
-## Gereksinimler
+## Requirements
 
 - GCC (GNU Compiler Collection)
-- POSIX uyumlu işletim sistemi (Linux)
-- pthread kütüphanesi
+- POSIX-compliant operating system (Linux)
+- pthread library
 
-## Teknik Detaylar
+## Technical Details
 
-- POSIX threads (pthread) kullanımı
-- Socket programlama
-- Semafor ve mutex kullanımı
-- Dosya I/O işlemleri 
+- POSIX threads (pthread) usage
+- Socket programming
+- Semaphore and mutex usage
+- File I/O operations
+
+## Description
+
+This final project implements a multi-threaded distributed chat and file server that allows multiple clients to connect simultaneously, exchange messages, and share files. The server uses thread pools for efficient resource management and POSIX synchronization primitives for thread-safe operations. 
