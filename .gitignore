@@ -1,0 +1,47 @@
+# Compiled files
+*.o
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+dist/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Executable files (without extension)
+fileManager
+main
+LogAnalyzer
+bank_server
+client
+server
+chatclient
+chatserver
+
+# Archive files
+*.zip
+*.tar.gz
+*.rar
